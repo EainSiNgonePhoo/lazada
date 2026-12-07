@@ -1,0 +1,75 @@
+<!DOCTYPE html>
+<html lang="en" class="bg-white text-gray-900">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title> LAZ shop more</title>
+    <link rel="stylesheet" href="./output.css">
+</head>
+
+<body class="bg-gray-100">
+    <!-- nav -->
+    <div class="" id="nav"></div>
+    <!-- header -->
+
+    <div id="header"></div>
+    <div class="mx-auto max-w-7xl w-full ">
+        <div class="bg-orange-600 w-full border"> 
+            <div class="text-white text-7xl text-center tracking-widest">Taobao
+                <div></div>
+            </div>
+            
+        </div>
+        <!-- this is change -->
+        <div class="flex justify-between mt-1 ">
+            <div class="flex gap-9">
+                <div class="text-gray-500 hover:text-orange-500 mx-2">categories</div>
+                <a href="" class="text-gray-500 hover:text-orange-500">Store</a>
+                <a href="" class="text-gray-500 hover:text-orange-500">Product</a>
+                <a href="" class="text-gray-500 hover:text-orange-500">Profile</a>
+            </div>
+
+            <div>
+                <div>
+                    <input class="border border-gray-300 mb-1" type="text" placeholder="Search in Store">
+                </div>
+
+            </div>
+
+        </div>
+        
+    </div>
+
+    <div class="mx-auto max-7xl w-full">
+        <img src="assets/tabao/tabao.webp" alt="tabao">
+
+    </div>
+   
+   
+
+    <!-- just for you -->
+    <div id="justforyou"></div>
+    <div id="footer"></div>
+    <script>
+        async function include(id, url) {
+            try {
+                const res = await fetch(url);
+                document.getElementById(id).innerHTML = await res.text();
+            } catch (err) {
+                console.error('Failed to load' + url, err);
+            }
+
+        }
+        include('nav', './components/nav.html');
+        include('header', './components/header.html');
+        include('footer', './components/footer.html');
+       
+    </script>
+    
+
+
+
+</body>
+
+</html>

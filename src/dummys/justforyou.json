@@ -1,0 +1,384 @@
+{
+    "A": [
+        {
+            "name": "Besee | Non-stick",
+            "name1":"Smokeless Flat",
+            "name2": "$",
+            "name3":"17.50",
+            "name4":"554",
+            "name5":"4.8(38)",
+            "image":"../assets/categories/cat1.avif",
+            "icon":"../assets/icons/stars.svg"
+        },
+        {
+           "name": "Besee | Non-stick",
+            "name1":"Smokeless Flat",
+            "name2": "$",
+            "name3":"17.50",
+            "name4":"554",
+            "name5":"4.8(38)",
+            "image":"../assets/categories/cat1.avif",
+            "icon":"../assets/icons/stars.svg"
+
+        },
+        {
+            "name": "Besee | Non-stick",
+            "name1":"Smokeless Flat",
+            "name2": "$",
+            "name3":"17.50",
+            "name4":"554",
+            "name5":"4.8(38)",
+            "image":"../assets/categories/cat1.avif",
+            "icon":"../assets/icons/stars.svg"
+
+        },
+        {
+            "name": "Besee | Non-stick",
+            "name1":"Smokeless Flat",
+            "name2": "$",
+            "name3":"17.50",
+            "name4":"554",
+            "name5":"4.8(38)",
+            "image":"../assets/categories/cat1.avif",
+            "icon":"../assets/icons/stars.svg"
+
+        },
+        {
+            "name": "Besee | Non-stick",
+            "name1":"Smokeless Flat",
+            "name2": "$",
+            "name3":"17.50",
+            "name4":"554",
+            "name5":"4.8(38)",
+            "image":"../assets/categories/cat1.avif",
+            "icon":"../assets/icons/stars.svg"
+
+        },
+        {
+            "name": "Besee | Non-stick",
+            "name1":"Smokeless Flat",
+            "name2": "$",
+            "name3":"17.50",
+            "name4":"554",
+            "name5":"4.8(38)",
+            "image":"../assets/categories/cat1.avif",
+            "icon":"../assets/icons/stars.svg"
+
+        }
+    ],
+    "B":[
+        {
+            "name": "Besee | Non-stick",
+            "name1":"Smokeless Flat",
+            "name2": "$",
+            "name3":"17.50",
+            "name4":"554",
+            "name5":"4.8(38)",
+            "image":"../assets/categories/cat2.avif",
+            "icon":"../assets/icons/stars.svg"
+        },
+        {
+            "name": "Besee | Non-stick",
+            "name1":"Smokeless Flat",
+            "name2": "$",
+            "name3":"17.50",
+            "name4":"554",
+            "name5":"4.8(38)",
+            "image":"../assets/categories/cat2.avif",
+            "icon":"../assets/icons/stars.svg"
+        },
+        {
+            "name": "Besee | Non-stick",
+            "name1":"Smokeless Flat",
+            "name2": "$",
+            "name3":"17.50",
+            "name4":"554",
+            "name5":"4.8(38)",
+            "image":"../assets/categories/cat2.avif",
+            "icon":"../assets/icons/stars.svg"
+        },
+        {
+           "name": "Besee | Non-stick",
+            "name1":"Smokeless Flat",
+            "name2": "$",
+            "name3":"17.50",
+            "name4":"554",
+            "name5":"4.8(38)",
+            "image":"../assets/categories/cat2.avif",
+            "icon":"../assets/icons/stars.svg"
+        },
+        {
+            "name": "Besee | Non-stick",
+            "name1":"Smokeless Flat",
+            "name2": "$",
+            "name3":"17.50",
+            "name4":"554",
+            "name5":"4.8(38)",
+            "image":"../assets/categories/cat2.avif",
+            "icon":"../assets/icons/stars.svg"
+
+        },
+        {
+            "name": "Besee | Non-stick",
+            "name1":"Smokeless Flat",
+            "name2": "$",
+            "name3":"17.50",
+            "name4":"554",
+            "name5":"4.8(38)",
+            "image":"../assets/categories/cat2.avif",
+            "icon":"../assets/icons/stars.svg"
+
+        }
+    ],
+     "C":[
+        {
+            "name": "Bicycle",
+            "name1":"Smokeless Flat",
+            "name2": "$",
+            "name3":"17.50",
+            "name4":"554",
+            "name5":"4.8(38)",
+            "image":"../assets/categories/cat2.avif",
+            "icon":"../assets/icons/stars.svg"
+        },
+        {
+            "name": "Bicycle",
+            "name1":"Smokeless Flat",
+            "name2": "$",
+            "name3":"17.50",
+            "name4":"554",
+            "name5":"4.8(38)",
+            "image":"../assets/categories/cat2.avif",
+            "icon":"../assets/icons/stars.svg"
+        },
+        {
+            "name": "Bicycle",
+            "name1":"Smokeless Flat",
+            "name2": "$",
+            "name3":"17.50",
+            "name4":"554",
+            "name5":"4.8(38)",
+            "image":"../assets/categories/cat2.avif",
+            "icon":"../assets/icons/stars.svg"
+        },
+        {
+           "name": "Bicycle",
+            "name1":"Smokeless Flat",
+            "name2": "$",
+            "name3":"17.50",
+            "name4":"554",
+            "name5":"4.8(38)",
+            "image":"../assets/categories/cat2.avif",
+            "icon":"../assets/icons/stars.svg"
+        }
+    ],
+     "D":[
+        {
+            "name": "Bicycle",
+            "name1":"Smokeless Flat",
+            "name2": "$",
+            "name3":"17.50",
+            "name4":"554",
+            "name5":"4.8(38)",
+            "image":"../assets/categories/cat2.avif",
+            "icon":"../assets/icons/stars.svg"
+        },
+        {
+           "name": "Bicycle",
+            "name1":"Smokeless Flat",
+            "name2": "$",
+            "name3":"17.50",
+            "name4":"554",
+            "name5":"4.8(38)",
+            "image":"../assets/categories/cat2.avif",
+            "icon":"../assets/icons/stars.svg"
+        },
+        {
+            "name":"product2",
+            "image":"../assets/justforyou/jfu1.avif",
+            "price":33.33
+        },
+        {
+            "name":"product2",
+            "image":"../assets/justforyou/jfu1.avif",
+            "price":33.33
+        }
+    ],
+     "E":[
+        {
+            "name":"product2",
+            "image":"../assets/justforyou/jfu1.avif",
+            "price":33.33
+        },
+        {
+            "name":"product2",
+            "image":"../assets/justforyou/jfu1.avif",
+            "price":33.33
+        },
+        {
+            "name":"product2",
+            "image":"../assets/justforyou/jfu1.avif",
+            "price":33.33
+        },
+        {
+            "name":"product2",
+            "image":"../assets/justforyou/jfu1.avif",
+            "price":33.33
+        }
+    ],
+     "F":[
+        {
+            "name":"product2",
+            "image":"../assets/justforyou/jfu1.avif",
+            "price":33.33
+        },
+        {
+            "name":"product2",
+            "image":"../assets/justforyou/jfu1.avif",
+            "price":33.33
+        },
+        {
+            "name":"product2",
+            "image":"../assets/justforyou/jfu1.avif",
+            "price":33.33
+        },
+        {
+            "name":"product2",
+            "image":"../assets/justforyou/jfu1.avif",
+            "price":33.33
+        }
+    ],
+     "G":[
+        {
+            "name":"product2",
+            "image":"../assets/justforyou/jfu1.avif",
+            "price":33.33
+        },
+        {
+            "name":"product2",
+            "image":"../assets/justforyou/jfu1.avif",
+            "price":33.33
+        },
+        {
+            "name":"product2",
+            "image":"../assets/justforyou/jfu1.avif",
+            "price":33.33
+        },
+        {
+            "name":"product2",
+            "image":"../assets/justforyou/jfu1.avif",
+            "price":33.33
+        }
+    ],
+     "H":[
+        {
+            "name":"product2",
+            "image":"../assets/justforyou/jfu1.avif",
+            "price":33.33
+        },
+        {
+            "name":"product2",
+            "image":"../assets/justforyou/jfu1.avif",
+            "price":33.33
+        },
+        {
+            "name":"product2",
+            "image":"../assets/justforyou/jfu1.avif",
+            "price":33.33
+        },
+        {
+            "name":"product2",
+            "image":"../assets/justforyou/jfu1.avif",
+            "price":33.33
+        }
+    ],
+     "I":[
+        {
+            "name":"product2",
+            "image":"../assets/justforyou/jfu1.avif",
+            "price":33.33
+        },
+        {
+            "name":"product2",
+            "image":"../assets/justforyou/jfu1.avif",
+            "price":33.33
+        },
+        {
+            "name":"product2",
+            "image":"../assets/justforyou/jfu1.avif",
+            "price":33.33
+        },
+        {
+            "name":"product2",
+            "image":"../assets/justforyou/jfu1.avif",
+            "price":33.33
+        }
+    ],
+     "J":[
+        {
+            "name":"product2",
+            "image":"../assets/justforyou/jfu1.avif",
+            "price":33.33
+        },
+        {
+            "name":"product2",
+            "image":"../assets/justforyou/jfu1.avif",
+            "price":33.33
+        },
+        {
+            "name":"product2",
+            "image":"../assets/justforyou/jfu1.avif",
+            "price":33.33
+        },
+        {
+            "name":"product2",
+            "image":"../assets/justforyou/jfu1.avif",
+            "price":33.33
+        }
+    ],
+     "K":[
+        {
+            "name":"product2",
+            "image":"../assets/justforyou/jfu1.avif",
+            "price":33.33
+        },
+        {
+            "name":"product2",
+            "image":"../assets/justforyou/jfu1.avif",
+            "price":33.33
+        },
+        {
+            "name":"product2",
+            "image":"../assets/justforyou/jfu1.avif",
+            "price":33.33
+        },
+        {
+            "name":"product2",
+            "image":"../assets/justforyou/jfu1.avif",
+            "price":33.33
+        }
+    ],
+     "L":[
+        {
+            "name":"product2",
+            "image":"../assets/justforyou/jfu1.avif",
+            "price":33.33
+        },
+        {
+            "name":"product2",
+            "image":"../assets/justforyou/jfu1.avif",
+            "price":33.33
+        },
+        {
+            "name":"product2",
+            "image":"../assets/justforyou/jfu1.avif",
+            "price":33.33
+        },
+        {
+            "name":"product2",
+            "image":"../assets/justforyou/jfu1.avif",
+            "price":33.33
+        }
+    ]
+
+}

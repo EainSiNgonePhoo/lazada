@@ -1,0 +1,22 @@
+<div id="justforyou-list" class="mx-auto max-w-7xl w-full">
+    <div>
+        <p class="text-gray-600 text-xl">Just For You</p>
+    </div>
+    <div id="justforyou" class="grid grid-cols-6 mt-3 gap-1 ">
+
+    </div>
+</div>
+<script>
+        async function include(id, url) {
+            try {
+                const res = await fetch(url);
+                document.getElementById(id).innerHTML = await res.text();
+            } catch (err) {
+                console.error('Failed to load ' + url, err);
+            }
+        }
+
+        include('justforyou', './components/justforyou.html');
+       
+        
+    </script>
